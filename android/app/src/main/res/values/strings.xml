@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tidal Alcove</string>
+
+    <string name="splash_title">TIDAL ALCOVE</string>
+    <string name="splash_subtitle">ARCTIC FISH GYRES</string>
+    <string name="splash_loading">LOADING...</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_drop_pellet">DROP PELLET</string>
+    <string name="cta_drop_again">DROP AGAIN</string>
+    <string name="btn_menu">MENU</string>
+    <string name="btn_pause">PAUSE</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_reset_currents">RESET CURRENTS</string>
+    <string name="btn_tide_hint">TIDE HINT</string>
+    <string name="btn_next_drift">NEXT DRIFT</string>
+    <string name="btn_skip">SKIP</string>
+    <string name="btn_next">NEXT</string>
+    <string name="btn_confirm">CONFIRM</string>
+    <string name="btn_cancel">CANCEL</string>
+
+    <string name="route_levels">LEVELS</string>
+    <string name="route_tutorial">TUTORIAL</string>
+    <string name="route_settings">SETTINGS</string>
+
+    <string name="menu_next_drift">NEXT DRIFT</string>
+    <string name="menu_hero_cta">TAP TO DIVE IN</string>
+    <string name="menu_empty">NO DRIFT CLEARED YET - THE ALCOVE IS HUNGRY</string>
+
+    <string name="stat_fish_fed">FISH FED</string>
+    <string name="stat_best_releases">BEST RELEASES</string>
+    <string name="stat_pellets">PELLETS</string>
+    <string name="stat_par">PAR</string>
+    <string name="stat_releases">RELEASES</string>
+
+    <string name="fmt_fraction">%1$d/%2$d</string>
+    <string name="fmt_gyre_drift">GYRE %1$d - DRIFT %2$d</string>
+    <string name="fmt_fish_count">%1$d FISH</string>
+    <string name="fmt_par">PAR %1$d</string>
+    <string name="fmt_best">BEST %1$d</string>
+    <string name="fmt_drift_number">DRIFT %1$d</string>
+
+    <string name="thermocline">THERMOCLINE</string>
+    <string name="label_intake">INTAKE</string>
+    <string name="label_outlet">OUTLET</string>
+    <string name="game_hint">TAP A TILE TO TURN THE CURRENT - DROP A PELLET WHEN THE PREVIEW REACHES A FISH</string>
+    <string name="banner_gyre">GYRE FORMED - PELLET REFUNDED</string>
+    <string name="banner_lost">CURRENT LOST</string>
+
+    <string name="tutorial_title">COACH</string>
+    <string name="tutorial_step_1">TAP A TILE - EACH TAP TURNS IT A QUARTER TURN</string>
+    <string name="tutorial_step_2">THE DASHED CURRENT SHOWS WHERE A PELLET WILL GO</string>
+    <string name="tutorial_step_3">DROP A PELLET - EVERY FISH ON THE CURRENT IS FED</string>
+
+    <string name="tutorial_panel_title">ALCOVE RULES</string>
+    <string name="tutorial_card_1_title">TURN THE TILES</string>
+    <string name="tutorial_card_1_body">Every tap turns one current tile a quarter turn. Rotation is free and unlimited.</string>
+    <string name="tutorial_card_2_title">READ THE PREVIEW</string>
+    <string name="tutorial_card_2_body">The dashed line runs from the intake to wherever the water currently ends.</string>
+    <string name="tutorial_card_3_title">PIERCE THE THERMOCLINE</string>
+    <string name="tutorial_card_3_body">A shaft carries the flow down or up while the surface current runs straight across it.</string>
+    <string name="tutorial_card_4_title">CLOSE A GYRE</string>
+    <string name="tutorial_card_4_body">A current that loops back on itself circulates twice and refunds the pellet.</string>
+
+    <string name="result_win">ALCOVE FED</string>
+    <string name="result_loss">THE CURRENT STILLED</string>
+    <string name="result_sub_win">%1$d FISH FED IN %2$d RELEASES</string>
+    <string name="result_sub_loss">%1$d FISH STILL WAITING</string>
+    <string name="result_empty">NO FISH REACHED THE FOOD THIS DRIFT</string>
+
+    <string name="levels_title">ALCOVE MAP</string>
+    <string name="levels_first">THE FIRST DRIFT</string>
+    <string name="levels_locked">CLEAR DRIFT %1$d TO OPEN</string>
+    <string name="section_drifts">DRIFTS</string>
+    <string name="section_options">OPTIONS</string>
+
+    <string name="settings_title">ALCOVE OPTIONS</string>
+    <string name="setting_flow_arrows">FLOW ARROWS</string>
+    <string name="setting_colour_safe">COLOUR SAFE MARKERS</string>
+    <string name="setting_slow_pellet">SLOW PELLET</string>
+    <string name="setting_reset">RESET ALCOVE PROGRESS</string>
+    <string name="dialog_reset_title">RESET ALCOVE PROGRESS</string>
+    <string name="dialog_reset_body">This clears every drift, tide mark and best release count.</string>
+    <string name="pause_title">CURRENT HELD</string>
+
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="state_ready">READY</string>
+    <string name="state_in_flight">IN FLIGHT</string>
+    <string name="state_disabled">DISABLED</string>
+    <string name="state_fed">FED</string>
+    <string name="state_waiting">WAITING</string>
+    <string name="state_frozen">FROZEN</string>
+    <string name="state_rotatable">ROTATABLE</string>
+    <string name="state_locked">LOCKED</string>
+    <string name="marker_surface">S</string>
+    <string name="marker_deep">D</string>
+
+    <string name="cd_logo">Tidal Alcove emblem</string>
+    <string name="cd_gyre">Circulating current gyre</string>
+    <string name="cd_pellet">Krill food pellet</string>
+    <string name="cd_surface_fish">Surface shelf fish</string>
+    <string name="cd_deep_fish">Deep basin fish</string>
+    <string name="cd_ice">Ice crusted tile</string>
+    <string name="cd_home">Return to the menu</string>
+    <string name="cd_pause">Hold the current</string>
+    <string name="cd_tide_marks">Tide marks earned</string>
+
+    <string name="drift_1">SHELF EDGE</string>
+    <string name="drift_2">GLASS FLOE</string>
+    <string name="drift_3">BRINE CHANNEL</string>
+    <string name="drift_4">COLD TONGUE</string>
+    <string name="drift_5">KELP LANTERN</string>
+    <string name="drift_6">SEAL HOLE</string>
+    <string name="drift_7">UNDER-ICE RIVER</string>
+    <string name="drift_8">MIDNIGHT SHELF</string>
+    <string name="drift_9">KRILL BLOOM</string>
+    <string name="drift_10">POLYNYA</string>
+    <string name="drift_11">DEEP LANTERN</string>
+    <string name="drift_12">THE ALCOVE</string>
+</resources>
